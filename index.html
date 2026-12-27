@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>عدّاد</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#070B0C">
+<link rel="icon" href="icon-192.png">
 <style>
 :root{--bg:#070B0C;--panel:#0F0D0B;--card:#191510;--digit:#F5E9D0;--colon:#6B5B45;--acc:#F3A054}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#F5E9D0;font-family:system-ui,sans-serif;text-align:center}
@@ -221,4 +224,5 @@ function tick(){
   document.title='عدّاد';
 }
 setInterval(tick,200);addEventListener('pagehide',save);theme();render();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js')}</script>
+</body></html>
